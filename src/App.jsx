@@ -14,62 +14,65 @@ const CONFIG = {
   distanceBetweenUs: "5,240 km",
   city1: "Marrakech",
   city2: "New York",
-  loveLetter: `lghzala dyali,
+  loveLetter: `Dear Bnti,
 
-Every morning I wake up and the first thing I think of is you — your smile, the way you laugh at your own jokes before you finish them, and the sound of your voice when you're trying to be serious but can't help smiling.
+They say you only fall in love once, but that can’t be true you know why? Because every time I look at that pretty little face of yours i fall in love all over again, when i go to sleep i feel you by my side when i dream i see you, when i wake up i miss you, your my everything now my wife my bestfriend and my whole world, loving you is like breathing i can't stop.
 
-Distance is a strange thing. It makes ordinary moments feel precious. A good night text, a random photo of something that reminded me of you, a video call that goes on for hours until one of us falls asleep — these little things have become my favorite part of every single day.
+I still remember every single second from the first time i saw you, walking towards me the first time i touched you the first time i huged you the first time i kissed those lips the first time having u between my arms it was out of this world i felt like i never needed anything else from life but you and making u happy, i am the luckiest man alive to have as a wife.
 
-I don't know exactly when I fell for you, but I know it was somewhere between laughing at nothing and talking about everything. You are the person I want to tell everything to. The first one I think of when something good happens.
+Bnti i will chose u everyday every hour every minute every second for the rest of our life i love u more than u can imagine kan7maq elik okantsta elik, i can't wait till we get married share the same roof give the love and the treatment younrally deserve and grow old together ur my future.
 
-On your birthday, I want you to know: you are worth every mile, every time zone, every moment of missing you. You are my home, no matter how far we are.
+On your birthday, I want you to know: you are worth every kilometre between us, every time zone, every moment of missing you. You are my home, no matter how far we are.
 
 I love you endlessly.
 
 Forever yours,
 Anouar ❤️`,
-  surpriseMessage: "This gift is simple: it's a promise. To be there. Always. Through every kilometer, every timezone, every hard day — I choose you, today and every day. Happy Birthday, my love. 🌹",
+  surpriseMessage: "This gift is simple: you will get your real gift When we meet abnti i just want u too know that u deserve even more if i could i would give u the whole world ahyati — I choose you, today and every day. Happy Birthday, my love. 🌹",
   loveNotes: [
-    "You make every ordinary day feel like an adventure 🌟",
-    "The way you laugh is my favorite sound in the world 😂❤️",
-    "I'd cross any ocean just to hold your hand 🌊",
-    "You're the reason I believe in soulmates ✨",
-    "Even your weird habits are adorable to me 🤭",
-    "You make me want to be a better person every day 🌱",
-    "I fall for you a little more every single day 💫",
-    "Distance is just a test our love keeps acing 📚",
-    "You're my favorite notification 📱❤️",
-    "I love how you care about literally everything 🌍",
-    "Your voice is the best song I know 🎵",
-    "You're the plot twist I never saw coming 📖",
-    "I love that you're weird in exactly my kind of way 🦋",
-    "You make every time zone worth staying up for ⏰",
-    "My heart does something embarrassing every time I see you 💓",
-    "You are the definition of home for me 🏠",
-    "I smile at my phone too much because of you 😊",
-    "The best decision I ever made was falling for you 🍀",
-    "You're my favorite person to overthink with 🤔💕",
-    "I love how you make everything feel lighter 🌸",
-    "You have absolutely ruined me for anyone else 😅❤️",
-    "Every love song suddenly made sense when I met you 🎶",
-    "I love you even when the WiFi is bad 😤❤️",
-    "You make the world better just by existing 🌺",
-    "I think about you approximately too many times per day 💭",
-    "You are so, so loved — in case you needed a reminder 💌",
-    "Falling for you was the easiest thing I've ever done 🪂",
-    "I'd watch your favorite terrible show a thousand more times 📺",
-    "You're the reason I look forward to tomorrow 🌅",
-    "Happy Birthday to the most beautiful soul I know 🎂✨",
+    "Your Smile",
+    "Your laugh",
+    "Your pure Heart❤️",
+    "Your Kindness",
+    "Your beautiful Soul🦋",
+    "your yapping😂",
+    "Your gentle Honesty💗",
+    "Your sensitivity",
+    "Your passion",
+    "Your humor",
+    "those beautiful eyes kay7mqo",
+    "Your perfection❤️",
+    "Your style",
+    "How silly you are",
+    "Your cuteness🦋",
+    "How clingy you are💗",
+    "how samrt you are",
+    "Your beautiful wild imagination",
+    "Your late-night questions",
+    "the way u act around me❤️",
+    "the way you talk",
+    
+    "The way you tell me everything",
+    "The way you make me proud everytime❤️",
+    "your ambition to achive your goals",
+    "How soft you are",
+    "the way my heart skips a beat when I see you or when i think about you",
+    "I love u because you carries a kind of beauty that words are always too small to describe❤️",
+    "I love you because your presence alone make the angels question their own perfection💗",
+    "kanbghik abnti and every detail about you, With each breath I take i will love even more",
+    "kanbghik🌺",
+    
+    
   ],
   photos: [
-    { src: "https://placehold.co/400x500/FFD6E8/c9849a?text=Memory+1+%F0%9F%93%B8", caption: "Our first photo together 📸" },
-    { src: "https://placehold.co/400x300/FFC1D6/c9849a?text=Memory+2+%E2%9C%A8", caption: "That perfect evening ✨" },
-    { src: "https://placehold.co/400x600/E8D7FF/9b89c9?text=Memory+3+%F0%9F%98%82", caption: "Laughing at nothing 😂" },
-    { src: "https://placehold.co/400x400/FFD6E8/c9849a?text=Memory+4+%F0%9F%8C%B8", caption: "Best day ever 🌸" },
-    { src: "https://placehold.co/400x350/FFC1D6/c9849a?text=Memory+5+%F0%9F%92%95", caption: "You looked beautiful here 💕" },
-    { src: "https://placehold.co/400x500/E8D7FF/9b89c9?text=Memory+6+%F0%9F%8C%B9", caption: "My favorite smile 🌹" },
+    { src: "/src/assets/pictures/first pic.jpg", caption: "Our first photo together 📸" },
+    { src: "/src/assets/pictures/love u pic.jpg", caption: "this picture will always be perfect🌺" },
+    { src: "/src/assets/pictures/rabat evining.jpg", caption: "The way u look beautfull in black" },
+    { src: "/src/assets/pictures/chefechaoun.jpg", caption: "im speachless everytime i see this one merti ghzala💗" },
+    { src: "/src/assets/pictures/cute.jpg", caption: "this my wallpaper u look cute abnti💕" },
+    { src: "/src/assets/pictures/all thime fav.jpg", caption: "my all time fav 🌹" },
   ],
-  surprisePhoto: "https://placehold.co/280x280/FFD6E8/c9849a?text=Us+%F0%9F%92%95",
+  surprisePhoto: "/src/assets/pictures/tulips.jpg",
 };
 // ═══════════════════════════════════════════════════════════
 
@@ -412,7 +415,7 @@ function MiniGame({ onComplete }) {
       const id = idRef.current++;
       setFallers(prev => [...prev, {
         id, x: rnd(10, w-50),
-        emoji: ["❤️","💕","🌸","💗","✨"][id%5],
+        emoji: ["❤️","💕","🌸","💗"][id%5],
         dur: rnd(2.5,5)
       }]);
     }, 750);
@@ -660,7 +663,7 @@ function SurpriseGift() {
               transition={{type:"spring",stiffness:150}}
               style={{background:"rgba(255,255,255,0.95)",borderRadius:28,boxShadow:"0 12px 40px #FFD6E877",
                 border:"1px solid #FFD6E8",padding:36}}>
-              <div style={{fontSize:48,marginBottom:12}}>🌹</div>
+              <div style={{fontSize:48,marginBottom:12}}></div>
               <img src={CONFIG.surprisePhoto} alt="Surprise"
                 style={{width:140,height:140,borderRadius:20,objectFit:"cover",margin:"0 auto 20px",
                   display:"block",boxShadow:"0 4px 20px #FFD6E8AA",border:"4px solid #FFD6E8"}}/>
@@ -700,14 +703,14 @@ function FinalSection() {
         <h2 style={{
           fontSize:"clamp(1.4rem,4.5vw,2.6rem)",fontWeight:900,lineHeight:1.35,
           color:"#EC4899",marginBottom:16}}>
-          "No matter how many kilometers<br/>separate us,{" "}
-          <span style={{color:"#A855F7"}}>you will always be my favorite place."</span>
+          "No matter where you<br/>Are,{" "}
+          <span style={{color:"#A855F7"}}>I will love you more every singl day."</span>
         </h2>
         <p style={{color:"#F472B6",fontSize:18,fontWeight:700,marginBottom:6}}>
-          Happy Birthday, {CONFIG.girlfriendName} 🎂
+          Happy Birthday, Abnti 🎂
         </p>
         <p style={{color:"#F9A8D4",fontSize:13}}>
-          With all my love, from {CONFIG.city1} to {CONFIG.city2} — {CONFIG.yourName} ❤️
+          With all my love, ❤️-ANOUAR
         </p>
         <motion.div style={{marginTop:36,display:"flex",justifyContent:"center",gap:12,flexWrap:"wrap"}}
           initial={{opacity:0}} whileInView={{opacity:1}} transition={{delay:0.5}}>
