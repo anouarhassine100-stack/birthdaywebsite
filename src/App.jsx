@@ -5,6 +5,14 @@ import { motion, AnimatePresence } from "framer-motion";
 // ═══════════════════════════════════════════════════════════
 // ✏️  CUSTOMIZE EVERYTHING IN THIS BLOCK
 // ═══════════════════════════════════════════════════════════
+import firstpic from "./assets/pictures/firstpic.jpg";
+import loveupic from "./assets/pictures/loveupic.jpg";
+import rabatEvening from "./assets/pictures/rabatevining.jpg";
+import chefchaouen from "./assets/pictures/chefechaoun.jpg";
+import cute from "./assets/pictures/cute.jpg";
+import alltimeFav from "./assets/pictures/allthimefav.jpg";
+
+import tulips from "./assets/pictures/tulips.jpg";
 const CONFIG = {
   girlfriendName: "Sara",
   yourName: "Anouar",
@@ -65,14 +73,14 @@ Anouar ❤️`,
     
   ],
   photos: [
-    { src: "/src/assets/pictures/first pic.jpg", caption: "Our first photo together 📸" },
-    { src: "/src/assets/pictures/love u pic.jpg", caption: "this picture will always be perfect🌺" },
-    { src: "/src/assets/pictures/rabat evining.jpg", caption: "The way u look beautfull in black" },
-    { src: "/src/assets/pictures/chefechaoun.jpg", caption: "im speachless everytime i see this one merti ghzala💗" },
-    { src: "/src/assets/pictures/cute.jpg", caption: "this my wallpaper u look cute abnti💕" },
-    { src: "/src/assets/pictures/all thime fav.jpg", caption: "my all time fav 🌹" },
+    { src: firstpic, caption: "Our first photo together 📸" },
+    { src: loveupic, caption: "this picture will always be perfect🌺" },
+    { src: rabatEvening, caption: "The way u look beautfull in black" },
+    { src: chefchaouen, caption: "im speachless everytime i see this one merti ghzala💗" },
+    { src: cute, caption: "this my wallpaper u look cute abnti💕" },
+    { src: alltimeFav, caption: "my all time fav 🌹" },
   ],
-  surprisePhoto: "/src/assets/pictures/tulips.jpg",
+  surprisePhoto: tulips,
 };
 // ═══════════════════════════════════════════════════════════
 
